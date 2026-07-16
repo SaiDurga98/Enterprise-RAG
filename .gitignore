@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Data
+DATA/
+processed_data/
+
+# OS / editor
+.DS_Store
+.claude/settings.local.json
